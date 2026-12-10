@@ -1,0 +1,18 @@
+{
+  "iteration": "DAM-I01",
+  "input": "outputs/DAM_Manuscript_Source_and_Verification.zip",
+  "input_sha256": "8b8c995bc281c9071a728f34100e25e1c7a8e1e80361a2792761177074647f14",
+  "hypothesis": "With fixed bounds and ranking lengths, rank order can yield equal count vectors but different interval query outputs. With positive lower caps and capacity shortages, no claim of universal speedup is warranted without trying a direct query-capable baseline.",
+  "rival": "The original zero-floor exact-cap benchmark admits count-only recovery, and a tiny cap box admits direct enumeration faster than dense endpoint aggregation.",
+  "structural_gate": "For both fixed rank orders ABC and BAC with lower=(0,1,1), upper=(1,1,1), K=1, B=1, compare both axes against an independently enumerated exact cap oracle. Identical diagonals and different range counts are required. Any implementation/oracle disagreement stops the test.",
+  "performance_families": [
+    {"name":"mixed_shortage", "runs":[[0,2],[1,4],[2,1],[3,3],[4,4],[6,3],[7,2],[0,1],[1,4],[3,2],[4,5],[6,4],[7,4]],"lower":[1,5,3,2,6,4,0,2],"upper":[12,12,12,12,12,12,12,12],"k":16,"bounds":[8,24,48],"explicit_oracle":false},
+    {"name":"few_varying_caps", "runs":[[0,1],[1,1],[2,1]],"lower":[0,1,1],"upper":[96,1,1],"k":1,"bounds":[8,24,48],"explicit_oracle":true},
+    {"name":"mixed_short_and_full", "runs":[[1,1],[0,1],[2,1],[0,3],[1,1]],"lower":[0,1,1],"upper":[12,8,12],"k":4,"bounds":[8,16,24],"explicit_oracle":true}
+  ],
+  "measurements": "Seven matched timing pairs, rotating method order after one warm-up. Descriptive medians and observed range. Compare identical count vectors to repeated old kernel, and all range queries to direct cap witnesses where enabled. Timing for exact query-capable methods includes preprocessing and all intervals, evaluated separately from count-only timings.",
+  "decision": "Any exact mismatch is NO-GO. If the structural gate passes but the sweep is slower than a query-capable rival by at least 20% on any prespecified family, retain the theorem and reject general empirical superiority. Stop after the nine fixed configurations and one targeted confirmation: evaluate a distinct run-length 10^100 instance with structurally derivable output counts and queries. No retuning or expansion this iteration.",
+  "seed": "none, fixed synthetic inputs",
+  "independent_unit": "input configuration, timings are repeated measurements of it",
+  "compute_limit": "nine fixed configurations, seven measured repeats, local CPU only"
+}

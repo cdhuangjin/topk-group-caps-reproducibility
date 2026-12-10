@@ -1,0 +1,19 @@
+verify_distinct_counts
+73076 cutoff-count comparisons passed
+6 closed-form cases on 101-digit run lengths passed
+
+verify_incremental
+115200 exhaustive incremental-count comparisons passed
+6 compressed incremental-count comparisons passed
+18538 seeded multigroup incremental-count comparisons passed
+
+verify_unrank
+3 focused regressions: 8 ordinal queries, 0 disagreements
+Two-group exhaustive index: 13440 settings, 15168 ordinal queries, 238 mixed settings, 0 disagreements
+Three-group exhaustive index: 36072 settings, 41148 ordinal queries, 468 mixed settings, 0 disagreements
+Seeded multigroup index: 7406 settings, 11334 ordinal queries, 460 mixed settings, 0 disagreements
+6 exact indices on compressed short outputs passed
+
+verify_boundaries
+115200 exhaustive small-rank comparisons passed
+4554 exhaustive hardness-coefficient comparisons passed

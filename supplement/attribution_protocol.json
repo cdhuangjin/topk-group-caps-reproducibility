@@ -1,0 +1,11 @@
+{
+ "hypothesis": "Runwise all-budget processing retains at least 1.20x wall-clock advantage over runwise per-budget counting on the capacity-shortage scenario at B=48 even though it also builds the query table.",
+ "rival": "The reported advantage disappears after both methods use runwise factor updates.",
+ "primary":"median runwise repeated / runwise batch, capacity-shortage B=48",
+ "secondary":"2x2 timing of candidatewise and runwise, repeated and batch; factor-removal controls",
+ "gate":{"mixed_shortage":[8,24,48],"long_run":48,"alternating":48},
+ "confirmation":{"mixed_short_and_full":[24],"few_varying_caps":[8]},
+ "order":"nine rotated measured repeats after one warm-up per method, per configuration",
+ "stopping":"any exact mismatch stops. If primary ratio <1.20 retain negative and do not expand. Otherwise do two prespecified confirmations then stop. Timing evidence is descriptive.",
+ "correctness":"every count vector must match the delivered candidatewise repeat; full batch query tables must agree. Independently check direct-cap counts on low-cap-box cases."
+}

@@ -1,0 +1,741 @@
+{
+  "protocol_sha256": "f445687051ea52f900708ac0f8e5ef567b0da4bd590485d25037472f758421c7",
+  "probe_sha256": "6ab2c66f9b82080b35f276fcad11a5d3f51a36904c2fac0a0cba23e8d365f6a3",
+  "structure_check": {
+    "ABC": {
+      "counts": [
+        1,
+        1
+      ],
+      "intersection_union": [
+        0,
+        2
+      ]
+    },
+    "BAC": {
+      "counts": [
+        1,
+        1
+      ],
+      "intersection_union": [
+        1,
+        1
+      ]
+    },
+    "five_item": [
+      [
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    ]
+  },
+  "compressed_check": {
+    "digits": 101,
+    "counts": 8,
+    "intervals": 36,
+    "disagreements": 0
+  },
+  "configurations": [
+    {
+      "family": "mixed_shortage",
+      "B": 8,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "extreme_intersection_union": [
+        1,
+        1
+      ],
+      "adjacent_nonzero_turnover": 0,
+      "all_range_queries_against_oracle": 0,
+      "times_ns": {
+        "sweep_count": [
+          148400,
+          152000,
+          150900,
+          149700,
+          145500,
+          121400,
+          126300
+        ],
+        "separate": [
+          752000,
+          753400,
+          817000,
+          645600,
+          629800,
+          600100,
+          815900
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 148400,
+        "separate": 752000
+      }
+    },
+    {
+      "family": "mixed_shortage",
+      "B": 24,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        9,
+        11,
+        12,
+        12
+      ],
+      "extreme_intersection_union": [
+        1,
+        12
+      ],
+      "adjacent_nonzero_turnover": 7,
+      "all_range_queries_against_oracle": 0,
+      "times_ns": {
+        "sweep_count": [
+          3762000,
+          1682100,
+          1553300,
+          1395000,
+          1630400,
+          1411000,
+          1447000
+        ],
+        "separate": [
+          25486300,
+          25199800,
+          19728900,
+          19619700,
+          20384400,
+          19229200,
+          19182100
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 1553300,
+        "separate": 19728900
+      }
+    },
+    {
+      "family": "mixed_shortage",
+      "B": 48,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        9,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        15,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "extreme_intersection_union": [
+        1,
+        17
+      ],
+      "adjacent_nonzero_turnover": 11,
+      "all_range_queries_against_oracle": 0,
+      "times_ns": {
+        "sweep_count": [
+          4987600,
+          5001600,
+          4930400,
+          4897200,
+          4868500,
+          4961900,
+          4854300
+        ],
+        "separate": [
+          166811500,
+          164440300,
+          164604000,
+          166227400,
+          165805800,
+          165044600,
+          165127500
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 4930400,
+        "separate": 165127500
+      }
+    },
+    {
+      "family": "few_varying_caps",
+      "B": 8,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "extreme_intersection_union": [
+        1,
+        1
+      ],
+      "adjacent_nonzero_turnover": 0,
+      "all_range_queries_against_oracle": 45,
+      "times_ns": {
+        "sweep_count": [
+          75600,
+          76100,
+          75500,
+          75500,
+          74100,
+          76100,
+          75700
+        ],
+        "separate": [
+          271900,
+          273300,
+          264500,
+          260600,
+          260300,
+          271300,
+          264500
+        ],
+        "sweep_queries": [
+          79400,
+          79100,
+          76600,
+          77900,
+          76900,
+          77900,
+          76900
+        ],
+        "direct_queries": [
+          22200,
+          20400,
+          22400,
+          19000,
+          19300,
+          18700,
+          18100
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 75600,
+        "separate": 264500,
+        "sweep_queries": 77900,
+        "direct_queries": 19300
+      }
+    },
+    {
+      "family": "few_varying_caps",
+      "B": 24,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "extreme_intersection_union": [
+        1,
+        1
+      ],
+      "adjacent_nonzero_turnover": 0,
+      "all_range_queries_against_oracle": 325,
+      "times_ns": {
+        "sweep_count": [
+          441100,
+          434300,
+          423100,
+          434000,
+          432400,
+          417400,
+          419400
+        ],
+        "separate": [
+          2788900,
+          2855400,
+          2812000,
+          2821900,
+          2807500,
+          2805500,
+          2824700
+        ],
+        "sweep_queries": [
+          437700,
+          438200,
+          438400,
+          449300,
+          443900,
+          437400,
+          430800
+        ],
+        "direct_queries": [
+          73200,
+          58500,
+          55500,
+          57600,
+          57500,
+          56400,
+          58500
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 432400,
+        "separate": 2812000,
+        "sweep_queries": 438200,
+        "direct_queries": 57600
+      }
+    },
+    {
+      "family": "few_varying_caps",
+      "B": 48,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "extreme_intersection_union": [
+        1,
+        1
+      ],
+      "adjacent_nonzero_turnover": 0,
+      "all_range_queries_against_oracle": 1225,
+      "times_ns": {
+        "sweep_count": [
+          1557100,
+          1516500,
+          1546300,
+          1645100,
+          1510500,
+          1566700,
+          1513800
+        ],
+        "separate": [
+          17719700,
+          17446400,
+          17604900,
+          17403900,
+          17234700,
+          17634500,
+          18113600
+        ],
+        "sweep_queries": [
+          1598500,
+          1575100,
+          1651600,
+          1568500,
+          1559900,
+          1604500,
+          1616800
+        ],
+        "direct_queries": [
+          458900,
+          167700,
+          175700,
+          181600,
+          175200,
+          174400,
+          170800
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 1546300,
+        "separate": 17604900,
+        "sweep_queries": 1598500,
+        "direct_queries": 175200
+      }
+    },
+    {
+      "family": "mixed_short_and_full",
+      "B": 8,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "extreme_intersection_union": [
+        1,
+        1
+      ],
+      "adjacent_nonzero_turnover": 0,
+      "all_range_queries_against_oracle": 45,
+      "times_ns": {
+        "sweep_count": [
+          78700,
+          79200,
+          78900,
+          81200,
+          79600,
+          77900,
+          78200
+        ],
+        "separate": [
+          451900,
+          446300,
+          405900,
+          409100,
+          401000,
+          401400,
+          395500
+        ],
+        "sweep_queries": [
+          89500,
+          82900,
+          78900,
+          83900,
+          80200,
+          80900,
+          78800
+        ],
+        "direct_queries": [
+          163500,
+          144600,
+          139100,
+          139400,
+          140400,
+          139900,
+          138400
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 78900,
+        "separate": 405900,
+        "sweep_queries": 80900,
+        "direct_queries": 139900
+      }
+    },
+    {
+      "family": "mixed_short_and_full",
+      "B": 16,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "extreme_intersection_union": [
+        1,
+        3
+      ],
+      "adjacent_nonzero_turnover": 2,
+      "all_range_queries_against_oracle": 153,
+      "times_ns": {
+        "sweep_count": [
+          228400,
+          222900,
+          216800,
+          223200,
+          216100,
+          237800,
+          229400
+        ],
+        "separate": [
+          1818300,
+          1804400,
+          1823700,
+          1809100,
+          1815200,
+          1907100,
+          1842000
+        ],
+        "sweep_queries": [
+          225600,
+          227200,
+          229600,
+          224800,
+          221700,
+          244600,
+          237700
+        ],
+        "direct_queries": [
+          331900,
+          340100,
+          327100,
+          327200,
+          366700,
+          357400,
+          343800
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 223200,
+        "separate": 1818300,
+        "sweep_queries": 227200,
+        "direct_queries": 340100
+      }
+    },
+    {
+      "family": "mixed_short_and_full",
+      "B": 24,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "extreme_intersection_union": [
+        1,
+        5
+      ],
+      "adjacent_nonzero_turnover": 4,
+      "all_range_queries_against_oracle": 325,
+      "times_ns": {
+        "sweep_count": [
+          445800,
+          448000,
+          456500,
+          502400,
+          449600,
+          451400,
+          448700
+        ],
+        "separate": [
+          4979000,
+          4932000,
+          4904500,
+          5095400,
+          4905100,
+          4926700,
+          4900200
+        ],
+        "sweep_queries": [
+          453300,
+          461100,
+          455900,
+          476500,
+          462200,
+          450700,
+          459100
+        ],
+        "direct_queries": [
+          500100,
+          495700,
+          499500,
+          493600,
+          519700,
+          510000,
+          494700
+        ]
+      },
+      "medians_ns": {
+        "sweep_count": 449600,
+        "separate": 4926700,
+        "sweep_queries": 459100,
+        "direct_queries": 499500
+      }
+    }
+  ]
+}

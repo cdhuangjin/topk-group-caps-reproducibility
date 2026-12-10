@@ -1,0 +1,11 @@
+{
+  "iteration": "DAM-I02",
+  "hypothesis": "For each candidate-bearing run, the forced terminal group is constant and other capped prefixes do not change. One factor removal and one factor insertion per run produce the same query table as one pair per candidate.",
+  "rival": "Slack or prefix state could depend on earlier candidate updates, invalidating reuse at a cutoff inside a run or at a boundary between groups.",
+  "gate": "Require equality of every cumulative table entry on 2500 fixed-seed new scenarios, agreement with an independent explicit-cap oracle on the first 300, and exact factor-removal counts on long-run and small-run controls. Any mismatch fails. Confirm on the frozen additional 500 cases and a 101-digit centered window.",
+  "seed_gate": 31415926,
+  "seed_confirm": 27182818,
+  "primary_measure": "exact table equality and number of calls to remove_group",
+  "effect_prediction": "candidate offsets K..K+B within a single run need one removal instead of B+1; one-item alternating runs can require B+1 removals",
+  "stopping_rule": "fixed synthetic gate and confirmation only, no timing claims for this prototype"
+}

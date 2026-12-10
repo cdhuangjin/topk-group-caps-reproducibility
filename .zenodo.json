@@ -1,0 +1,20 @@
+{
+  "title": "Reproducibility artifact for Exact Cross-Budget Counting of Top-K Lists under Group Caps",
+  "creators": [
+    {
+      "name": "Huang, Jin"
+    },
+    {
+      "name": "Liao, Dongxian"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "description": "<p>Python implementations, synthetic combinatorial instance specifications and generators, exact verification checks and results, and archived timing samples for Table 3. The included verification script reconstructs Table 3 from the archived timing samples.</p>",
+  "keywords": [
+    "top-k lists",
+    "exact counting",
+    "combinatorial algorithms",
+    "reproducibility"
+  ]
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: Please cite this reproducibility artifact when using these materials.
+title: Reproducibility artifact for Exact Cross-Budget Counting of Top-K Lists under
+  Group Caps
+type: software
+authors:
+- given-names: Jin
+  family-names: Huang
+- given-names: Dongxian
+  family-names: Liao
+version: 1.0.0
+abstract: Python implementations, synthetic combinatorial instance specifications
+  and generators, exact verification checks and results, and archived timing samples
+  for Table 3. The included verification script reconstructs Table 3 from the archived
+  timing samples.
